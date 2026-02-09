@@ -1,4 +1,4 @@
-package main.java;
+
 
 public interface Target {
 	public String addition(String a, String b);

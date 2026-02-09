@@ -1,10 +1,7 @@
-package test.java;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.Test;
-
-import main.java.Adapter;
 
 public class AdapterTest {
 
